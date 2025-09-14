@@ -1,0 +1,159 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background: #141414;
+}
+
+#table {
+  display: grid;
+  grid-template-columns: repeat(38, 48px);
+  grid-gap: 5px;
+  justify-content: center;
+}
+.table-container{
+  transform: scale(0.82);
+  transform-origin: top center;
+}
+
+.element {
+  border: 1px solid #333;
+  background: #f0f0f0;
+  width:45px;
+  height: 60px;
+  display: grid;
+  grid-template-rows:12px 1fr 12px 12px; /* number, symbol, name, weight */
+  text-align: center;
+  position: relative;
+  font-family: Arial, sans-serif;
+  font-size: 9px;
+}
+.element .number {
+  justify-self: start; /* top left */
+  padding-left: 3px;
+  font-size: 10px;
+}
+.element .symbol {
+  font-size: 14px;
+  align-self: center;
+  text-align: center;
+  font-weight: bold;
+}
+.element .name {
+  text-align: center;
+  font-size: 8px;
+}
+.element .weight {
+  font-size: 9px;
+  color: #555;
+}
+.element.active {
+  position: local;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(3);
+  background: el.type.toLowerCase().replace(/\s+/g, "");
+  z-index: 1000;
+  border: 2px solid black;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+
+
+.particle {
+  border: 1px solid #333;
+  background: #f0f0f0;
+  width:45px;
+  height: 60px;
+  display: grid;
+  grid-template-rows:12px 1fr 12px 12px; /* mass, symbol, name, charge */
+  text-align: center;
+  position: relative;
+  font-family: Arial, sans-serif;
+  font-size: 9px;
+}
+.particle .mass {
+  text-align: left;
+  vertical-align: top;
+  padding-left: 3px;
+  font-size: 10px;
+}
+.particle .charge {
+  text-align: right;
+  vertical-align: top;
+  padding-right: 3px;
+  font-size: 9px;
+  color: #555;
+}
+.particle .symbol {
+  font-size: 14px;
+  align-self: center;
+  font-weight: bold;
+}
+.particle .name {
+  text-align: left;
+  vertical-align: bottom;
+  padding-left: 3px;
+  font-size: 10px;
+}
+.particle.active {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(3);
+  background: white;
+  z-index: 1000;
+  border: 2px solid black;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.dimmed {
+  opacity: 0.3;
+}
+
+
+.nonmetal {
+  background: #66ff66;
+  border-color: #ffffff
+}
+.noblegas {
+  background: #ff99cc;
+  border-color: #ffffff;
+}
+.alkalimetals {
+  background: #ff3300;
+  border-color: #ffffff;
+}
+.alkalinemetals {
+  background: #ff9900;
+  border-color: #ffffff;
+}
+.metalloids {
+  background: #ffff00;
+  border-color: #ffffff;
+}
+.halogens {
+  background: #9999ff;
+  border-color: #ffffff;
+}
+.posttransitionmetals {
+  background: #cc00cc;
+  border-color: #ffffff;
+}
+.transitionmetals {
+  background: #9bc2e6;
+  border-color: #ffffff;
+}
+.innertransitionmetals {
+  background: #006699;
+  border-color: #ffffff;
+}
+.lavosides {
+  background: #00ff99;
+  border-color: #ffffff;
+}
+.particle {
+  background: #d9d9d9;
+  border-color: #ffffff;
+}
